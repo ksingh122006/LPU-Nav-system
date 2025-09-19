@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image + Text Button</title>
+  <style>
+    .redirect-btn {
+      display: flex;
+      width: 300px;
+      height: 100px;
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      transition: transform 0.2s;
+    }
+    .redirect-btn:hover {
+      transform: scale(1.03);
+    }
+    .btn-img {
+      width: 50%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .btn-text {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 16px;
+      font-weight: bold;
+      background: #f8f8f8;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <section>
+   <div style="display: flex;">
+  <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+    <img src="indoor statium.jpeg" alt="Stadium" class="btn-img">
+    <div class="btn-text">Visit Stadium</div>
+  </button>
+  <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+    <img src="indoor statium.jpeg" alt="Stadium" class="btn-img">
+    <div class="btn-text">Visit Stadium</div>
+  </button>
+  </div>
+  </section>
+</body>
+</html>

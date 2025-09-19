@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+            min-height: 100vh;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 120px;
+            background: rgba(255,255,255,0.95);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+            border-radius: 0 0 18px 18px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .navbar img {
+            width: 140px;
+            height: 32px;
+            object-fit: contain;
+            padding-top: 0;
+        }
+        .nav-links {
+            display: flex;
+            gap: 18px;
+        }
+        .nav-link {
+            padding: 12px 24px;
+            color: #6366f1;
+            font-weight: 600;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+        }
+        .nav-link:hover {
+            background: #6366f1;
+            color: #fff;
+            box-shadow: 0 2px 8px rgba(99,102,241,0.12);
+        }
+        .main-content {
+            max-width: 1200px;
+            margin: 48px auto 0 auto;
+            padding: 0 24px;
+        }
+        .button-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+            margin-top: 32px;
+        }
+        .redirect-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 260px;
+            height: 220px;
+            border: none;
+            border-radius: 18px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 4px 24px rgba(99,102,241,0.10);
+            background: #fff;
+            transition: transform 0.18s, box-shadow 0.18s;
+            position: relative;
+        }
+        .redirect-btn:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 8px 32px rgba(99,102,241,0.18);
+        }
+        .btn-img {
+            width: 100%;
+            height: 60%;
+            object-fit: cover;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .btn-text {
+            width: 100%;
+            height: 40%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: 700;
+            background: #f3f4f6;
+            color: #6366f1;
+            letter-spacing: 0.5px;
+            transition: background 0.2s, color 0.2s;
+        }
+        .redirect-btn:hover .btn-text {
+            background: #6366f1;
+            color: #fff;
+        }
+        @media (max-width: 900px) {
+            .navbar {
+                padding: 18px 24px;
+            }
+            .main-content {
+                padding: 0 8px;
+            }
+            .button-grid {
+                gap: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <img src="logo.jpeg" alt="Logo">
+        <div class="nav-links">
+            <a class="nav-link" href="#">Signup</a>
+            <a class="nav-link" href="About.html">About</a>
+            <a class="nav-link" href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div class="button-grid">
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="indoor statium.jpeg" alt="Stadium" class="btn-img">
+                <div class="btn-text">Visit Stadium</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="fashionblock.jpeg" alt="Fashion Block" class="btn-img">
+                <div class="btn-text">Visit Fashion Block</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="cse block.jpg" alt="CSE Block" class="btn-img">
+                <div class="btn-text">Visit CSE Block</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="art block.jpg" alt="Art Block" class="btn-img">
+                <div class="btn-text">Design Block</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="robopark.jpg" alt="Robopark" class="btn-img">
+                <div class="btn-text">Visit Robopark</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="cricket stadium.jpg" alt="Cricket Stadium" class="btn-img">
+                <div class="btn-text">Visit Cricket Stadium</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="physical educstion.jpg" alt="Physical Education Block" class="btn-img">
+                <div class="btn-text">Visit Physical Education Block</div>
+            </button>
+            <button class="redirect-btn" onclick="window.location.href='Discription.html'">
+                <img src="admsision block.jpg" alt="Admission Block" class="btn-img">
+                <div class="btn-text">Visit Admission Block</div>
+            </button>
+        </div>
+    </div>
+</body>
+
+</html>
